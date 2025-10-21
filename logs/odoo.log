@@ -1,0 +1,195 @@
+2025-10-21 14:01:48,826 1 WARNING ? odoo.tools.config: option addons_path, invalid addons directory '/mnt/extra-addons', skipped 
+2025-10-21 14:01:48,826 1 WARNING ? odoo.tools.config: option addons_path, invalid addons directory '/mnt/extra-addons', skipped 
+2025-10-21 14:01:48,826 1 WARNING ? odoo.tools.config: missing --http-interface/http_interface, using 0.0.0.0 by default, will change to 127.0.0.1 in 20.0 
+2025-10-21 14:01:48,826 1 INFO ? odoo: Odoo version 19.0-20251008 
+2025-10-21 14:01:48,826 1 INFO ? odoo: Using configuration file at /etc/odoo/odoo.conf 
+2025-10-21 14:01:48,826 1 INFO ? odoo: addons paths: _NamespacePath(['/usr/lib/python3/dist-packages/odoo/addons', '/var/lib/odoo/.local/share/Odoo/addons/19.0', '/usr/lib/python3/dist-packages/addons']) 
+2025-10-21 14:01:48,826 1 INFO ? odoo: database: odoo@db:5432 
+2025-10-21 14:01:48,972 1 INFO ? odoo.service.server: HTTP service (werkzeug) running on def897c4cf43:8069 
+2025-10-21 14:02:24,768 1 INFO ? odoo.service.server: Initiating shutdown 
+2025-10-21 14:02:24,768 1 INFO ? odoo.service.server: Hit CTRL-C again or send a second signal to force the shutdown. 
+2025-10-21 14:02:25,012 1 INFO ? odoo.sql_db: ConnectionPool(read/write;used=0/count=0/max=64): Closed 2 connections  
+2025-10-21 14:02:25,551 1 WARNING ? odoo.tools.config: option addons_path, invalid addons directory '/mnt/extra-addons', skipped 
+2025-10-21 14:02:25,551 1 WARNING ? odoo.tools.config: option addons_path, invalid addons directory '/mnt/extra-addons', skipped 
+2025-10-21 14:02:25,551 1 WARNING ? odoo.tools.config: missing --http-interface/http_interface, using 0.0.0.0 by default, will change to 127.0.0.1 in 20.0 
+2025-10-21 14:02:25,552 1 INFO ? odoo: Odoo version 19.0-20251008 
+2025-10-21 14:02:25,552 1 INFO ? odoo: Using configuration file at /etc/odoo/odoo.conf 
+2025-10-21 14:02:25,552 1 INFO ? odoo: addons paths: _NamespacePath(['/usr/lib/python3/dist-packages/odoo/addons', '/var/lib/odoo/.local/share/Odoo/addons/19.0', '/usr/lib/python3/dist-packages/addons']) 
+2025-10-21 14:02:25,552 1 INFO ? odoo: database: odoo@db:5432 
+2025-10-21 14:02:25,703 1 INFO ? odoo.service.server: HTTP service (werkzeug) running on def897c4cf43:8069 
+2025-10-21 14:02:55,072 1 INFO ? odoo.service.server: Initiating shutdown 
+2025-10-21 14:02:55,072 1 INFO ? odoo.service.server: Hit CTRL-C again or send a second signal to force the shutdown. 
+2025-10-21 14:02:55,235 1 INFO ? odoo.sql_db: ConnectionPool(read/write;used=0/count=0/max=64): Closed 2 connections  
+2025-10-21 14:03:03,068 1 WARNING ? odoo.tools.config: option addons_path, invalid addons directory '/mnt/extra-addons', skipped 
+2025-10-21 14:03:03,068 1 WARNING ? odoo.tools.config: option addons_path, invalid addons directory '/mnt/extra-addons', skipped 
+2025-10-21 14:03:03,068 1 WARNING ? odoo.tools.config: missing --http-interface/http_interface, using 0.0.0.0 by default, will change to 127.0.0.1 in 20.0 
+2025-10-21 14:03:03,068 1 INFO ? odoo: Odoo version 19.0-20251008 
+2025-10-21 14:03:03,068 1 INFO ? odoo: Using configuration file at /etc/odoo/odoo.conf 
+2025-10-21 14:03:03,068 1 INFO ? odoo: addons paths: _NamespacePath(['/usr/lib/python3/dist-packages/odoo/addons', '/var/lib/odoo/.local/share/Odoo/addons/19.0', '/usr/lib/python3/dist-packages/addons']) 
+2025-10-21 14:03:03,068 1 INFO ? odoo: database: odoo@db:5432 
+2025-10-21 14:03:03,234 1 INFO ? odoo.service.server: HTTP service (werkzeug) running on f1418661e77c:8069 
+2025-10-21 14:03:48,311 1 INFO ? odoo.modules.loading: loading 1 modules... 
+2025-10-21 14:03:48,315 1 INFO ? odoo.modules.loading: 1 modules loaded in 0.00s, 0 queries (+0 extra) 
+2025-10-21 14:03:48,324 1 INFO ? odoo.modules.loading: loading 64 modules... 
+2025-10-21 14:03:48,579 1 INFO ? odoo.modules.loading: 64 modules loaded in 0.25s, 0 queries (+0 extra) 
+2025-10-21 14:03:48,660 1 INFO ? odoo.modules.loading: Modules loaded. 
+2025-10-21 14:03:48,689 1 INFO ? odoo.registry: Registry loaded in 0.394s 
+2025-10-21 14:03:48,690 1 INFO sigmasquare odoo.addons.base.models.ir_http: Generating routing map for key None 
+2025-10-21 14:03:48,737 1 INFO sigmasquare werkzeug: 172.18.0.1 - - [21/Oct/2025 14:03:48] "GET /web/database/manager HTTP/1.1" 200 - 23 0.020 0.422
+2025-10-21 14:03:49,096 1 INFO sigmasquare werkzeug: 172.18.0.1 - - [21/Oct/2025 14:03:49] "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 - 53 0.030 0.310
+2025-10-21 14:03:49,110 1 INFO sigmasquare werkzeug: 172.18.0.1 - - [21/Oct/2025 14:03:49] "GET /web/static/lib/bootstrap/js/dist/util/config.js.map HTTP/1.1" 404 - 9 0.003 0.008
+2025-10-21 14:03:49,125 1 INFO sigmasquare werkzeug: 172.18.0.1 - - [21/Oct/2025 14:03:49] "GET /web/static/lib/bootstrap/js/dist/util/component-functions.js.map HTTP/1.1" 404 - 9 0.004 0.009
+2025-10-21 14:03:49,138 1 INFO sigmasquare werkzeug: 172.18.0.1 - - [21/Oct/2025 14:03:49] "GET /web/static/lib/bootstrap/js/dist/util/backdrop.js.map HTTP/1.1" 404 - 9 0.003 0.007
+2025-10-21 14:03:49,153 1 INFO sigmasquare werkzeug: 172.18.0.1 - - [21/Oct/2025 14:03:49] "GET /web/static/lib/bootstrap/js/dist/util/focustrap.js.map HTTP/1.1" 404 - 9 0.003 0.010
+2025-10-21 14:03:49,165 1 INFO sigmasquare werkzeug: 172.18.0.1 - - [21/Oct/2025 14:03:49] "GET /web/static/lib/bootstrap/js/dist/util/scrollbar.js.map HTTP/1.1" 404 - 9 0.002 0.007
+2025-10-21 14:03:49,175 1 INFO sigmasquare werkzeug: 172.18.0.1 - - [21/Oct/2025 14:03:49] "GET /web/static/lib/bootstrap/js/dist/base-component.js.map HTTP/1.1" 404 - 9 0.002 0.006
+2025-10-21 14:03:49,186 1 INFO sigmasquare werkzeug: 172.18.0.1 - - [21/Oct/2025 14:03:49] "GET /web/static/lib/bootstrap/js/dist/modal.js.map HTTP/1.1" 404 - 9 0.002 0.006
+2025-10-21 14:03:49,243 1 INFO sigmasquare werkzeug: 172.18.0.1 - - [21/Oct/2025 14:03:49] "GET /web/static/lib/bootstrap/js/dist/util/index.js.map HTTP/1.1" 404 - 20 0.013 0.348
+2025-10-21 14:03:49,249 1 INFO sigmasquare werkzeug: 172.18.0.1 - - [21/Oct/2025 14:03:49] "GET /web/static/lib/bootstrap/js/dist/dom/event-handler.js.map HTTP/1.1" 404 - 20 0.015 0.349
+2025-10-21 14:03:49,259 1 INFO sigmasquare werkzeug: 172.18.0.1 - - [21/Oct/2025 14:03:49] "GET /web/static/lib/bootstrap/js/dist/dom/data.js.map HTTP/1.1" 404 - 20 0.014 0.360
+2025-10-21 14:03:49,259 1 INFO sigmasquare werkzeug: 172.18.0.1 - - [21/Oct/2025 14:03:49] "GET /web/static/lib/bootstrap/js/dist/dom/manipulator.js.map HTTP/1.1" 404 - 20 0.015 0.357
+2025-10-21 14:03:49,268 1 INFO sigmasquare werkzeug: 172.18.0.1 - - [21/Oct/2025 14:03:49] "GET /web/static/lib/bootstrap/js/dist/dom/selector-engine.js.map HTTP/1.1" 404 - 20 0.016 0.364
+2025-10-21 14:04:24,656 1 ERROR None odoo.addons.web.controllers.database: Database deletion error. 
+Traceback (most recent call last):
+  File "/usr/lib/python3/dist-packages/odoo/addons/web/controllers/database.py", line 117, in drop
+    dispatch_rpc('db', 'drop', [master_pwd, name])
+  File "/usr/lib/python3/dist-packages/odoo/http.py", line 439, in dispatch_rpc
+    return dispatch(method, params)
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3/dist-packages/odoo/service/db.py", line 518, in dispatch
+    check_super(passwd)
+  File "/usr/lib/python3/dist-packages/odoo/service/db.py", line 63, in check_super
+    raise odoo.exceptions.AccessDenied()
+odoo.exceptions.AccessDenied: Access Denied
+2025-10-21 14:04:24,688 1 INFO None werkzeug: 172.18.0.1 - - [21/Oct/2025 14:04:24] "POST /web/database/drop HTTP/1.1" 200 - 4 0.003 0.032
+2025-10-21 14:04:24,730 1 INFO sigmasquare werkzeug: 172.18.0.1 - - [21/Oct/2025 14:04:24] "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 - 9 0.003 0.008
+2025-10-21 14:04:24,836 1 INFO sigmasquare werkzeug: 172.18.0.1 - - [21/Oct/2025 14:04:24] "GET /web/static/lib/bootstrap/js/dist/util/index.js.map HTTP/1.1" 404 - 9 0.009 0.016
+2025-10-21 14:04:24,842 1 INFO sigmasquare werkzeug: 172.18.0.1 - - [21/Oct/2025 14:04:24] "GET /web/static/lib/bootstrap/js/dist/dom/data.js.map HTTP/1.1" 404 - 9 0.013 0.018
+2025-10-21 14:04:24,846 1 INFO sigmasquare werkzeug: 172.18.0.1 - - [21/Oct/2025 14:04:24] "GET /web/static/lib/bootstrap/js/dist/dom/selector-engine.js.map HTTP/1.1" 404 - 9 0.012 0.022
+2025-10-21 14:04:24,854 1 INFO sigmasquare werkzeug: 172.18.0.1 - - [21/Oct/2025 14:04:24] "GET /web/static/lib/bootstrap/js/dist/dom/manipulator.js.map HTTP/1.1" 404 - 9 0.013 0.029
+2025-10-21 14:04:24,854 1 INFO sigmasquare werkzeug: 172.18.0.1 - - [21/Oct/2025 14:04:24] "GET /web/static/lib/bootstrap/js/dist/dom/event-handler.js.map HTTP/1.1" 404 - 9 0.029 0.013
+2025-10-21 14:04:24,856 1 INFO sigmasquare werkzeug: 172.18.0.1 - - [21/Oct/2025 14:04:24] "GET /web/static/lib/bootstrap/js/dist/util/config.js.map HTTP/1.1" 404 - 9 0.016 0.028
+2025-10-21 14:04:24,882 1 INFO sigmasquare werkzeug: 172.18.0.1 - - [21/Oct/2025 14:04:24] "GET /web/static/lib/bootstrap/js/dist/util/component-functions.js.map HTTP/1.1" 404 - 9 0.010 0.024
+2025-10-21 14:04:24,891 1 INFO sigmasquare werkzeug: 172.18.0.1 - - [21/Oct/2025 14:04:24] "GET /web/static/lib/bootstrap/js/dist/util/backdrop.js.map HTTP/1.1" 404 - 9 0.016 0.018
+2025-10-21 14:04:24,895 1 INFO sigmasquare werkzeug: 172.18.0.1 - - [21/Oct/2025 14:04:24] "GET /web/static/lib/bootstrap/js/dist/base-component.js.map HTTP/1.1" 404 - 9 0.017 0.017
+2025-10-21 14:04:24,907 1 INFO sigmasquare werkzeug: 172.18.0.1 - - [21/Oct/2025 14:04:24] "GET /web/static/lib/bootstrap/js/dist/util/scrollbar.js.map HTTP/1.1" 404 - 9 0.027 0.022
+2025-10-21 14:04:24,908 1 INFO sigmasquare werkzeug: 172.18.0.1 - - [21/Oct/2025 14:04:24] "GET /web/static/lib/bootstrap/js/dist/util/focustrap.js.map HTTP/1.1" 404 - 9 0.032 0.018
+2025-10-21 14:04:24,908 1 INFO sigmasquare werkzeug: 172.18.0.1 - - [21/Oct/2025 14:04:24] "GET /web/static/lib/bootstrap/js/dist/modal.js.map HTTP/1.1" 404 - 9 0.019 0.028
+2025-10-21 14:04:40,893 1 INFO None odoo.sql_db: ConnectionPool(read/write;used=2/count=2/max=64): Closed 6 connections to 'user=odoo password=xxx dbname=sigmasquare host=db port=5432 application_name=odoo-1 sslmode=prefer' 
+2025-10-21 14:04:40,949 1 INFO None odoo.service.db: DROP DB: sigmasquare 
+2025-10-21 14:04:40,966 1 ERROR None odoo.sql_db: bad query: b'SELECT ( SELECT max(id) FROM "orm_signaling_registry"), ( SELECT max(id) FROM "orm_signaling_default"), ( SELECT max(id) FROM "orm_signaling_assets"), ( SELECT max(id) FROM "orm_signaling_stable"), ( SELECT max(id) FROM "orm_signaling_templates"), ( SELECT max(id) FROM "orm_signaling_routing"), ( SELECT max(id) FROM "orm_signaling_groups")'
+ERROR: cursor already closed 
+2025-10-21 14:04:40,972 1 INFO None odoo.sql_db: Connection to the database failed 
+2025-10-21 14:04:40,973 1 ERROR None odoo.http: Exception during request handling. 
+Traceback (most recent call last):
+  File "/usr/lib/python3/dist-packages/odoo/service/model.py", line 184, in retrying
+    result = func()
+             ^^^^^^
+  File "/usr/lib/python3/dist-packages/odoo/http.py", line 2329, in _serve_ir_http
+    self.registry['ir.http']._post_dispatch(response)
+  File "/usr/lib/python3/dist-packages/odoo/addons/utm/models/ir_http.py", line 26, in _post_dispatch
+    super()._post_dispatch(response)
+  File "/usr/lib/python3/dist-packages/odoo/addons/base/models/ir_http.py", line 364, in _post_dispatch
+    request.dispatcher.post_dispatch(response)
+  File "/usr/lib/python3/dist-packages/odoo/http.py", line 2404, in post_dispatch
+    self.request._save_session()
+  File "/usr/lib/python3/dist-packages/odoo/http.py", line 2152, in _save_session
+    max_age=get_session_max_inactivity(env),
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3/dist-packages/odoo/http.py", line 449, in get_session_max_inactivity
+    return int(ICP.get_param('sessions.max_inactivity_seconds', SESSION_LIFETIME))
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3/dist-packages/odoo/addons/base/models/ir_config_parameter.py", line 69, in get_param
+    return self._get_param(key) or default
+           ^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3/dist-packages/odoo/tools/cache.py", line 98, in lookup
+    return self.lookup(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3/dist-packages/odoo/tools/cache.py", line 155, in lookup
+    value = self.method(*args, **kwargs)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3/dist-packages/odoo/addons/base/models/ir_config_parameter.py", line 77, in _get_param
+    self.env.cr.execute("SELECT value FROM ir_config_parameter WHERE key = %s", [key])
+  File "/usr/lib/python3/dist-packages/odoo/sql_db.py", line 426, in execute
+    self._obj.execute(query, params)
+psycopg2.InterfaceError: cursor already closed
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/usr/lib/python3/dist-packages/odoo/orm/registry.py", line 118, in __new__
+    return cls.registries[db_name]
+           ~~~~~~~~~~~~~~^^^^^^^^^
+  File "/usr/lib/python3/dist-packages/odoo/tools/lru.py", line 57, in __getitem__
+    val = self._values[key]
+          ~~~~~~~~~~~~^^^^^
+KeyError: 'sigmasquare'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/usr/lib/python3/dist-packages/odoo/http.py", line 2800, in __call__
+    response = request._serve_db()
+               ^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3/dist-packages/odoo/http.py", line 2283, in _serve_db
+    raise self._update_served_exception(exc)
+  File "/usr/lib/python3/dist-packages/odoo/http.py", line 2281, in _serve_db
+    return service_model.retrying(serve_func, env=self.env)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3/dist-packages/odoo/service/model.py", line 230, in retrying
+    env.transaction.reset()
+  File "/usr/lib/python3/dist-packages/odoo/orm/environments.py", line 615, in reset
+    self.registry = Registry(self.registry.db_name)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3/dist-packages/odoo/orm/registry.py", line 120, in __new__
+    return cls.new(db_name)
+           ^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3/dist-packages/odoo/tools/func.py", line 88, in locked
+    return func(inst, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3/dist-packages/odoo/orm/registry.py", line 163, in new
+    registry.init(db_name)
+  File "/usr/lib/python3/dist-packages/odoo/orm/registry.py", line 286, in init
+    with closing(self.cursor()) as cr:
+                 ^^^^^^^^^^^^^
+  File "/usr/lib/python3/dist-packages/odoo/orm/registry.py", line 1150, in cursor
+    return self._db.cursor()
+           ^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3/dist-packages/odoo/sql_db.py", line 756, in cursor
+    return Cursor(self.__pool, self.__dbname, self.__dsn)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3/dist-packages/odoo/sql_db.py", line 358, in __init__
+    self._cnx: PsycoConnection = pool.borrow(dsn)
+                                 ^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3/dist-packages/odoo/tools/func.py", line 88, in locked
+    return func(inst, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3/dist-packages/odoo/sql_db.py", line 680, in borrow
+    result = psycopg2.connect(
+             ^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3/dist-packages/psycopg2/__init__.py", line 122, in connect
+    conn = _connect(dsn, connection_factory=connection_factory, **kwasync)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+psycopg2.OperationalError: connection to server at "db" (172.18.0.2), port 5432 failed: FATAL:  database "sigmasquare" does not exist
+
+2025-10-21 14:04:40,978 1 INFO None werkzeug: 172.18.0.1 - - [21/Oct/2025 14:04:40] "POST /web/database/drop HTTP/1.1" 500 - 4 0.052 0.350
+2025-10-21 14:04:41,020 1 INFO ? werkzeug: 172.18.0.1 - - [21/Oct/2025 14:04:41] "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 - 1 0.002 0.021
+2025-10-21 14:04:41,719 1 INFO ? werkzeug: 172.18.0.1 - - [21/Oct/2025 14:04:41] "GET /favicon.ico HTTP/1.1" 404 - 1 0.001 0.008
+2025-10-21 14:04:48,580 1 INFO None werkzeug: 172.18.0.1 - - [21/Oct/2025 14:04:48] "POST /web/database/drop HTTP/1.1" 303 - 2 0.003 0.641
+2025-10-21 14:04:48,928 1 INFO ? werkzeug: 172.18.0.1 - - [21/Oct/2025 14:04:48] "GET /web/database/manager HTTP/1.1" 200 - 2 0.003 0.341
+2025-10-21 14:04:48,957 1 INFO ? werkzeug: 172.18.0.1 - - [21/Oct/2025 14:04:48] "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 - 1 0.001 0.007
+2025-10-21 14:04:49,075 1 INFO ? werkzeug: 172.18.0.1 - - [21/Oct/2025 14:04:49] "GET /web/static/lib/bootstrap/js/dist/dom/selector-engine.js.map HTTP/1.1" 404 - 1 0.002 0.038
+2025-10-21 14:04:49,076 1 INFO ? werkzeug: 172.18.0.1 - - [21/Oct/2025 14:04:49] "GET /web/static/lib/bootstrap/js/dist/dom/event-handler.js.map HTTP/1.1" 404 - 1 0.001 0.040
+2025-10-21 14:04:49,076 1 INFO ? werkzeug: 172.18.0.1 - - [21/Oct/2025 14:04:49] "GET /web/static/lib/bootstrap/js/dist/dom/data.js.map HTTP/1.1" 404 - 1 0.002 0.040
+2025-10-21 14:04:49,077 1 INFO ? werkzeug: 172.18.0.1 - - [21/Oct/2025 14:04:49] "GET /web/static/lib/bootstrap/js/dist/util/index.js.map HTTP/1.1" 404 - 1 0.002 0.041
+2025-10-21 14:04:49,077 1 INFO ? werkzeug: 172.18.0.1 - - [21/Oct/2025 14:04:49] "GET /web/static/lib/bootstrap/js/dist/util/config.js.map HTTP/1.1" 404 - 1 0.002 0.040
+2025-10-21 14:04:49,078 1 INFO ? werkzeug: 172.18.0.1 - - [21/Oct/2025 14:04:49] "GET /web/static/lib/bootstrap/js/dist/dom/manipulator.js.map HTTP/1.1" 404 - 1 0.002 0.039
+2025-10-21 14:04:49,131 1 INFO ? werkzeug: 172.18.0.1 - - [21/Oct/2025 14:04:49] "GET /web/static/lib/bootstrap/js/dist/modal.js.map HTTP/1.1" 404 - 1 0.002 0.042
+2025-10-21 14:04:49,132 1 INFO ? werkzeug: 172.18.0.1 - - [21/Oct/2025 14:04:49] "GET /web/static/lib/bootstrap/js/dist/util/scrollbar.js.map HTTP/1.1" 404 - 1 0.002 0.044
+2025-10-21 14:04:49,133 1 INFO ? werkzeug: 172.18.0.1 - - [21/Oct/2025 14:04:49] "GET /web/static/lib/bootstrap/js/dist/util/backdrop.js.map HTTP/1.1" 404 - 1 0.001 0.045
+2025-10-21 14:04:49,133 1 INFO ? werkzeug: 172.18.0.1 - - [21/Oct/2025 14:04:49] "GET /web/static/lib/bootstrap/js/dist/util/component-functions.js.map HTTP/1.1" 404 - 1 0.001 0.046
+2025-10-21 14:04:49,134 1 INFO ? werkzeug: 172.18.0.1 - - [21/Oct/2025 14:04:49] "GET /web/static/lib/bootstrap/js/dist/util/focustrap.js.map HTTP/1.1" 404 - 1 0.001 0.046
+2025-10-21 14:04:49,134 1 INFO ? werkzeug: 172.18.0.1 - - [21/Oct/2025 14:04:49] "GET /web/static/lib/bootstrap/js/dist/base-component.js.map HTTP/1.1" 404 - 1 0.001 0.044
+2025-10-21 14:04:53,339 1 INFO ? odoo.service.server: Initiating shutdown 
+2025-10-21 14:04:53,339 1 INFO ? odoo.service.server: Hit CTRL-C again or send a second signal to force the shutdown. 
+2025-10-21 14:04:53,597 1 INFO ? odoo.sql_db: ConnectionPool(read/write;used=0/count=0/max=64): Closed 2 connections  
